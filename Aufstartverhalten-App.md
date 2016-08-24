@@ -16,9 +16,8 @@ Erinnerung zur festen Uhrzeit
 
 ## Code
 
-Sourcecode controller/Main.js
+Sourcecode `controller/Main.js`
 
-   `
         //<debug>
         Ext.Logger.info("Application launched");
         //</debug>
@@ -187,5 +186,4 @@ Sourcecode controller/Main.js
         _paq.push(['setCustomVariable', 2, 'version', Util.getVersion(), "visit"]);
         _paq.push(['setCustomVariable', 3, 'lang', Loc.get_lang(), "visit"]);
         _paq.push(['setCustomVariable', 4, 'langsetting', Loc.get_select_mode(), "visit"]);
-        _paq.push(['setCustomVariable', 5, 'userkey', Use.getUserId(), "visit"]);`
-
+        _paq.push(['setCustomVariable', 5, 'userkey', Use.getUserId(), "visit"]);
